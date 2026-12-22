@@ -59,8 +59,7 @@ Extension: - Chrome Extension APIs
 
 ### Clone Repository
 
-git clone https://github.com/trushantrathod/Conscia-Trained.git cd
-Conscia-Trained
+git clone https://github.com/ShreuChaudhari/Conscia-AI-powered-Companion.git
 
 ### Backend Setup
 
