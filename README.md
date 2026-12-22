@@ -101,5 +101,5 @@ Conscia-Trained/ │── backend/\
 
 ## 👨‍💻 Author
 
-Trushant Rathod\
-https://github.com/trushantrathod
+Shreya Chaudhari\
+https://github.com/ShreuChaudhari
