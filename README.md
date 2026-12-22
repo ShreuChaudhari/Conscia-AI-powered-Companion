@@ -2,6 +2,8 @@
 
 **How do customers feel about a product, and how does it score on the issues you care about?** Conscia shows review sentiment alongside four indicators covering environmental impact, labor rights, animal welfare, and corporate governance.
 
+Live Website - https://consciashop.netlify.app/
+
 [Quick start](#quick-start) · [How scoring works](#how-scoring-works) · [API reference](#api-reference) · [Troubleshooting](#troubleshooting)
 
 ## Explore a product
@@ -167,3 +169,6 @@ Invoke-RestMethod -Method Post -Uri 'http://127.0.0.1:5001/api/analyze-sentiment
 ## Chrome extension
 
 The [Manifest V3 extension](frontend/extension) is a prototype. Its popup still calls the older `/api/product-analysis` endpoint and omits the Firebase token required by the current API. Use the React dashboard for the complete shopping workflow.
+
+## Author
+Shreya Chaudhari 
