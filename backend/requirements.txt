@@ -1,0 +1,10 @@
+pandas
+Flask
+Flask-Cors
+scikit-learn
+tensorflow
+numpy
+lime
+google-generativeai
+vaderSentiment
+nltk
